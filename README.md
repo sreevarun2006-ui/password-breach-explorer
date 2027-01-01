@@ -53,3 +53,9 @@ send or save what you type. Even so, please don't enter a real password.
 
 Sree Varun M, KVS Vishal and Parthiv Mudireddy. Final project for the Data
 Visualization course at Amrita Vishwa Vidyapeetham, Bengaluru, November 2026.
+
+## License
+
+Our code, dashboards and written analysis are released under the
+[MIT License](LICENSE). The licence does not cover the original RockYou
+password list, which is not included here.
